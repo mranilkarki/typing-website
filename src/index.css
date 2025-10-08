@@ -1,0 +1,7 @@
+@import "tailwindcss";
+.font-nepali {
+  font-family: 'Noto Sans Devanagari', 'Preeti', 'Kalimati', Arial, sans-serif;
+  font-size: 1.1em;
+  line-height: 1.8;
+}
+
